@@ -1,0 +1,60 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+}
+
+.header,
+.footer{
+  background:#24292e;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+.container{
+  max-width:900px;
+  margin:40px auto;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.btn{
+  padding:12px 25px;
+  border:none;
+  background:#2563eb;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.btn:hover{
+  background:#1d4ed8;
+}
+
+.form{
+  display:flex;
+  gap:10px;
+}
+
+.form input{
+  flex:1;
+  padding:10px;
+}
+
+.form button{
+  padding:10px 20px;
+}
